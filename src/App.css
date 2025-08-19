@@ -1,0 +1,219 @@
+/* Layout base */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Logo animado */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 1em #ff4da6aa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 1em #ff80cbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Tarjeta base */
+.card {
+  padding: 2em;
+}
+
+/* Texto auxiliar */
+.read-the-docs {
+  color: #cc6699;
+}
+
+/* Tarjeta estilo K-drama */
+.hud-card {
+  position: relative;
+  background-color: #ffe6f0; /* rosa claro */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 6px rgba(255, 105, 180, 0.2);
+  margin-bottom: 1.5rem;
+  transition: box-shadow 0.3s ease;
+}
+.hud-card:hover {
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.4);
+}
+
+/* Imagen como fondo completo */
+.hud-card ion-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(0.7);
+}
+
+/* Overlay de contenido */
+.hud-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem;
+  color: #660033;
+  text-align: left;
+  background: linear-gradient(to top, rgba(255, 179, 217, 0.85), rgba(255, 230, 240, 0.3));
+  border-radius: 10px;
+}
+
+/* Título y subtítulo estilo romántico */
+.hud-card-content ion-card-title {
+  color: #ff4da6;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.hud-card-content ion-card-subtitle {
+  color: #ff80cB;
+  font-size: 1rem;
+}
+
+/* Botón estilo romántico */
+.neon-button {
+  background-color: #ff4da6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  box-shadow: 0 0 6px #ff4da655;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.neon-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 12px #ff4da688;
+}
+
+/* Texto brillante romántico */
+.glow-text {
+  color: #ffe6f0;
+  text-shadow: 0 0 4px #ff4da6, 0 0 8px #ff4da6;
+  font-weight: bold;
+}
+
+/* Fondo con gradiente rosa */
+.gradient-bg {
+  background: linear-gradient(135deg, #ffccdc, #ffb3d9, #ff99cc);
+}
+
+/* Input rosa */
+ion-item.custom-item {
+  --background: transparent;
+  --color: #660033;
+  --padding-start: 0.5rem;
+  --inner-padding-end: 0.5rem;
+  --highlight-color-focused: #ff4da6;
+  --border-color: #ff4da6;
+  --border-radius: 6px;
+  margin-top: 1rem;
+}
+ion-item.custom-item ion-label {
+  color: #ff80b5;
+  font-weight: 500;
+}
+ion-item.custom-item ion-input,
+ion-item.custom-item ion-textarea {
+  --background: #ffe6f0;
+  --color: #660033;
+  font-size: 15px;
+  padding: 0.5rem;
+}
+
+/* Segmento rosa */
+.segment-gamer {
+  background-color: #ffd6e8;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(255, 105, 180, 0.2);
+}
+
+/* IonSegment personalizado */
+ion-segment-button {
+  --color: #b34d79;
+  --background: transparent;
+  --indicator-color: #ff4da6;
+  color: #b34d79;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+ion-segment-button.segment-button-checked {
+  --color: #ff4da6;
+  color: #ff4da6;
+}
+ion-segment-button:hover {
+  color: #660033;
+}
+
+/* Lista romántica */
+.gamer-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+.gamer-list li {
+  position: relative;
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
+  color: #660033;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.gamer-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0.15rem;
+  color: #ff4da6;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* FAB estilo K-drama */
+.fab-gamer {
+  z-index: 100;
+}
+.fab-main {
+  --background: #ffe6f0;
+  --color: #ff4da6;
+  border: 1px solid #ff4da6;
+  box-shadow: 0 0 8px rgba(255, 77, 166, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.fab-main:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255, 77, 166, 0.4);
+}
+
+/* Opciones flotantes */
+.fab-option {
+  --background: #ffe6f0;
+  --color: #660033;
+  border: 1px solid #ff80b5;
+  box-shadow: 0 0 6px rgba(255, 128, 181, 0.1);
+  transition: background-color 0.2s ease, box-shadow 0.3s ease;
+}
+.fab-option:hover {
+  --background: #ff4da6;
+  --color: white;
+  box-shadow: 0 0 12px rgba(255, 77, 166, 0.4);
+}
